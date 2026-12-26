@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'export',
   // 1. TURBOPACK CONFIGURATION (Next.js 16 Native Engine)
   turbopack: {
     rules: {
