@@ -44,6 +44,7 @@ const nextConfig = {
 
   // 3. SECURITY & IMAGES CONFIGURATION
   images: {
+    unoptimized: true,
     dangerouslyAllowSVG: true,
     contentDispositionType: "attachment",
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
